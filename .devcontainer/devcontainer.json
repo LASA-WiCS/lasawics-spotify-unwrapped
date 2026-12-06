@@ -1,0 +1,11 @@
+{
+  "name": "LASA WiCS+ Spotify Unwrapped",
+  "image": "https://microsoft.com",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ritwickdey.LiveServer"
+      ]
+    }
+  }
+}

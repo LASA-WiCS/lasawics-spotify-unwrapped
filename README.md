@@ -13,9 +13,13 @@ Decode Spotify Wrapped using real **Hashmap aggregation** and **custom sorting a
    - **Python**: Open 'wrapped_engine.py' and complete TODO 1-3
 
 ## Running Code & Viewing Wrapped Card
-- **Java**: Run 'javac WrappedEngine.java && java WrappedEngine' in the terminal
-- **Python**: Run 'python3 wrapped_engine.py' in the terminal
-- **VIEW UI**: Right click the 'my_wrapped.html' file --> **"Open with Live Server"** (or download/preview) and show to a WiCS Captain!
+- **Java**: Run 'javac WrappedEngineStarter.java && java WrappedEngineStarter' in the terminal
+- **Python**: Run 'python3 wrapped_engine_starter.py' in the terminal
+- **VIEW UI**: Right click the 'wrapped.html' file --> **"Open with Live Server"** (or download/preview) and show to a WiCS Captain!
+
+## No GitHub Account? (Python Only) 
+If your chromebook can't log in to Github, or you'd like to use Python without Codespaces open this
+**[Open in Google Colab] (https://google.com)
 
 ## Flags
 1. **VALID MINUTES LISTENED:**: Spotify only counts a stream is 'ms_played>= 30,000' (30sec), so filter out skips and calculate total minutes listened
