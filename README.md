@@ -19,7 +19,8 @@ Decode Spotify Wrapped using real **Hashmap aggregation** and **custom sorting a
 
 ## No GitHub Account? (Python Only) 
 If your chromebook can't log in to Github, or you'd like to use Python without Codespaces open this
-**[Open in Google Colab] (https://google.com)
+**[Open in Google Colab] (https://colab.research.google.com/drive/1FxDF7RUWhw2ROBl_t_VQ1OQMV90B0Gt7?usp=sharing)
+
 
 ## Flags
 1. **VALID MINUTES LISTENED:**: Spotify only counts a stream is 'ms_played>= 30,000' (30sec), so filter out skips and calculate total minutes listened
